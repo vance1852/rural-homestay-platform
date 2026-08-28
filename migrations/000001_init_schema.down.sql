@@ -1,0 +1,8 @@
+DROP TABLE IF EXISTS audit_logs;
+DROP TABLE IF EXISTS reviews;
+DROP TABLE IF EXISTS activity_registrations;
+DROP TABLE IF EXISTS activities;
+DROP TABLE IF EXISTS bookings;
+DROP TABLE IF EXISTS properties;
+DROP TABLE IF EXISTS sessions;
+DROP TABLE IF EXISTS users;
